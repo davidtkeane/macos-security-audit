@@ -1,0 +1,5 @@
+# Audit reports (contain machine-specific data)
+reports/
+
+# macOS
+.DS_Store
